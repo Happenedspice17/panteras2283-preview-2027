@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 ## Qué es
 Forja: app web de temporada del equipo FRC Panteras 2283 (React + Vite + TypeScript, Supabase con RLS, GitHub Pages). Guías de diseño en `docs/guias/*.md` (la app renderiza todo `.md` de esa carpeta: no pongas ahí archivos que no sean guías; la política va en `POLITICA.md.txt`).
